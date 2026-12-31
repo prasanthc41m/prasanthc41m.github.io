@@ -24,20 +24,6 @@ TOOLS:
 
 BurpSuite, Nmap, Nessus, Wireshark, Nikto, OpenVas, Metasploit, Hydra, OWASP ZAP, dnSpy, Splunk, Symantec, Sophos, FortiGate, Nessus, OpenVAS, MHN, Kali Linux, Nethunter, OpenEDR, FortiGate, Cyberoam, pfSense, Acunetix, MHN, ELK Stack, Wazuh
 
-Achievements:
-
-- Contributed to the identification and mitigation of a critical vulnerability (XSS) in Codologic's forum application, Codoforum and recognized by The MITRE Corporation and Exploit Database
-- Published finding on Portswigger Web Security's website on January 13, 2020 titled "Codoforum software patched against stored XSS vulnerability" , demonstrating expertise in web security
-
-- The MITRE Corporation [CVE-2020-5842] – Codoforum 4.8.3 allows XSS in the user registration page which allows to compromise administrators 
-- Exploit Database [EDB-ID: 47876] – Codoforum 4.8.3 – Persistent Cross-Site Scripting
-- Exploit Database [GHDB-ID: 5689] – Google Dork Description: intext:”powered by codoforum”inurl:”/user/login”  
-
-Volunteer Experience:
-
-- Volunteer at Kerala Police Cyberdome (2020 - Present)
-- Chapter Leader at OWASP Kannur Chapter (2021 - 2023)
-
 Training and Certifications:
 
 - EC-Council Certified Security Analyst (ECSA V9) - Feb 2019 
@@ -47,16 +33,30 @@ Training and Certifications:
 - Cisco Certified Network Associate (CCNA)
 - Microsoft Certified Systems Engineer (MCSE)
 
+Volunteer Experience:
+
+- Volunteer at Kerala Police Cyberdome (2020 - Present)
+- Chapter Leader at OWASP Kannur Chapter (2021 - 2023)
+
+Achievements:
+
+- Contributed to the identification and mitigation of a critical vulnerability (XSS) in Codologic's forum application, Codoforum and recognized by The MITRE Corporation and Exploit Database
+- Published finding on Portswigger Web Security's website on January 13, 2020 titled "Codoforum software patched against stored XSS vulnerability" , demonstrating expertise in web security
+
+- The MITRE Corporation [CVE-2020-5842] – Codoforum 4.8.3 allows XSS in the user registration page which allows to compromise administrators 
+- Exploit Database [EDB-ID: 47876] – Codoforum 4.8.3 – Persistent Cross-Site Scripting
+- Exploit Database [GHDB-ID: 5689] – Google Dork Description: intext:”powered by codoforum”inurl:”/user/login”  
+
+Open Source projects:
+
+- Ping, GNOME Shell Extension, 2023: designed and published (with AI-assisted development) an extension on the official GNOME Extensions site that shows live IP and domain latency in the top bar. extensions.gnome.org/extension/6260/ping
+
 Conferences:
 
 - Organized multiple events as a Chapter Leader at OWASP Kannur Chapter in 2022
 - Provided technical support at the Cyber Security Summit 2021 "Real Time Real Attack" hosted by Kerala Police Cyberdome Kozhikode
 - Organized Retrain-2021, Adversary Emulation - A Practical Approach with eHackify Cybersecurity Research & Trainings
 - Provided technical support at Redteam Hacker Academy's Redteam Security Summit-2018, Cyber Security & Hacking Conference
-
-Open Source projects:
-
-- Ping, GNOME Shell Extension, 2023: designed and published (with AI-assisted development) an extension on the official GNOME Extensions site that shows live IP and domain latency in the top bar. extensions.gnome.org/extension/6260/ping
 
 Interests:
 
