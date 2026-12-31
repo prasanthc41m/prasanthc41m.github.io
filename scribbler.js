@@ -54,6 +54,10 @@ Conferences:
 - Organized Retrain-2021, Adversary Emulation - A Practical Approach with eHackify Cybersecurity Research & Trainings
 - Provided technical support at Redteam Hacker Academy's Redteam Security Summit-2018, Cyber Security & Hacking Conference
 
+Open Source projects:
+
+- Ping, GNOME Shell Extension, 2023: designed and published (with AI-assisted development) an extension on the official GNOME Extensions site that shows live IP and domain latency in the top bar. extensions.gnome.org/extension/6260/ping
+
 Interests:
 
 - Reading blogs and articles, attending webinars, workshops, and events, bug and threat hunting, creating CTFs,  open-source AI-assisted software development projects and contributing to the cybersecurity and open-source communities.\
