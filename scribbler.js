@@ -14,15 +14,15 @@ if (document.getElementsByClassName('demo').length > 0) {
   var i = 0;
   var txt = `whoami
 
- \     A seasoned and accomplished cybersecurity professional with nearly two decade of experience in the IT industry. With 3 years of dedicated experience in cybersecurity and a proven track record of identifying and reporting vulnerabilities, I have the skills, knowledge, and drive to tackle complex security challenges. My expertise in systems, networks, and security combined with my certifications and volunteer work demonstrates my commitment to staying current in the ever-evolving field of cybersecurity.
+ \    Seasoned IT professional with nearly two decades of experience across systems, networks, and security. Three years of dedicated cybersecurity experience, with a proven record of identifying and reporting vulnerabilities. Certified and volunteer-active, with a commitment to staying current in infrastructure and cybersecurity.
 
 Skills:
 
-OWASP, SAST, DAST, Infrastructure, Web Applications and Mobile Applications Penetration Testing, Vulnerability Assessment, Monitoring and Triage, IOC Monitoring, Log Analysis, SIEM, SOAR, EDR, Analytical and Critical Thinking, Threat Detection, Event Security, Monitoring, Dashboard Creation, Wire Shark, Active Learning, Excellent Communication, Self-Motivated, Computer Networking, Operating Systems, Network Administration, Symantec Endpoint Protection, Risk Mitigation, Tenable Nessus, Splunk SIEM, Threat Research
+Infrastructure, Windows Server, Linux, OS Administration, Networking, LAN, WAN, VPN, DNS, DHCP, Routing, Switching, Firewall Management, Endpoint Security, Antivirus, Network Protection, VMware, Hyper-V, Proxmox, VirtualBox, Cybersecurity, Vulnerability Management, Security Incident Response, IT Monitoring, Alert Management, Infrastructure Performance Management, Microsoft Azure, Google Cloud, Amazon AWS, Identity and Access Management, IAM Process Improvement, Policy Communication, Network Security, Firewalls, WAFs, IDS/IPS, VPNs, Reverse Proxies, Internet Browsing Restrictions, Software Download Controls, Security System Maintenance, Change Control, Cross-Functional Coordination, Threat Mitigation, Client Reporting, AV/EDR, Proxies, Exchange Security, VM Tools, Customer Requirements Management, OWASP, Web Applications and Mobile Applications Penetration Testing, Vulnerability Assessment, SIEM, EDR, Analytical and Critical Thinking, Threat Detection, Event Security, Wireshark, Active Learning, Excellent Communication, Self-Motivated, Computer Networking, Operating Systems, Network Administration, Symantec Endpoint Protection, Risk Mitigation, Tenable Nessus, Splunk SIEM, Threat Research
 
 TOOLS: 
 
-BurpSuite, Nmap, Nessus, Wireshark, Nikto, OpenVas, Metasploit, Hydra, OWASP ZAP, dnSpy, Splunk, QRadar, Sentinel, Microsoft Defender, Symantec, Sophos, FortiGate, Nessus, OpenVAS, MHN, Kali Linux
+BurpSuite, Nmap, Nessus, Wireshark, Nikto, OpenVas, Metasploit, Hydra, OWASP ZAP, dnSpy, Splunk, Symantec, Sophos, FortiGate, Nessus, OpenVAS, MHN, Kali Linux, Nethunter, OpenEDR, FortiGate, Cyberoam, pfSense, Acunetix, MHN, ELK Stack, Wazuh
 
 Achievements:
 
@@ -40,7 +40,7 @@ Volunteer Experience:
 
 Training and Certifications:
 
-- EC-Council Certified Security Analyst (ECSA V9) - Feb 2019 - Feb 2025
+- EC-Council Certified Security Analyst (ECSA V9) - Feb 2019 
 - Certified Security Analyst (CSA) - 2018
 - Apple Certified Support Professional 10.7 (ACSP) - Jul 2012
 - Certified Arcos PAM Implementor (CAPI)
@@ -56,7 +56,7 @@ Conferences:
 
 Interests:
 
-- Reading blogs and articles, attending webinars,workshops and events, bug/threat-hunting, creating CTFs, supporting and contributing to the cybersecurity community and more.\
+- Reading blogs and articles, attending webinars, workshops, and events, bug and threat hunting, creating CTFs,  open-source AI-assisted software development projects and contributing to the cybersecurity and open-source communities.\
 
   `;
   var speed = 5;
