@@ -14,7 +14,7 @@ if (document.getElementsByClassName('demo').length > 0) {
   var i = 0;
   var txt = `whoami
 
- \    Seasoned IT professional with nearly two decades of experience across systems, networks, and security. Three years of dedicated cybersecurity experience, with a proven record of identifying and reporting vulnerabilities. Certified and volunteer-active, with a commitment to staying current in infrastructure and cybersecurity.
+ \ Seasoned IT professional with nearly two decades of experience across systems, networks, and security. Three years of dedicated cybersecurity experience, with a proven record of identifying and reporting vulnerabilities. Certified and volunteer-active, with a commitment to staying current in infrastructure and cybersecurity.
 
 Skills:
 
